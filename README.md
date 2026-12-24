@@ -1,6 +1,6 @@
 # 🔗 URL Shortener
 
-A full-stack URL shortener built with **TypeScript**, **React** and **Express**, running on Appwrite Sites at **[url.tapiwa.me](https://url.tapiwa.me/)**. Short links with optional custom aliases, real scannable QR codes, per-day click analytics, and storage that survives a restart.
+A full-stack URL shortener built with **TypeScript**, **React** and **Express** with local setup instructions below. Short links with optional custom aliases, real scannable QR codes, per-day click analytics, and storage that survives a restart.
 
 <p>
   <img src="https://img.shields.io/github/languages/top/tapiwamakandigona/url-shortener?style=for-the-badge&color=blue" alt="Top Language" />
